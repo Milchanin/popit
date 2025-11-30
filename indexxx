@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Применение ИТ в магистерской диссертации</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #222;
+      background: linear-gradient(135deg, #e3f2fd, #fafafa);
+    }
+
+    header {
+      background-color: #004080;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      padding: 30px 40px;
+    }
+
+    h1, h2 {
+      color: #8FBC8F;
+    }
+
+    section {
+      margin-bottom: 25px;
+    }
+
+    .logo-container {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 15px;
+      margin: 10px 0;
+    }
+
+    .logo-container img {
+      height: 50px;
+      width: auto;
+    }
+
+    ul {
+      list-style: square;
+      margin: 10px 0 10px 25px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #444;
+      font-size: 14px;
+      border-top: 1px solid #ddd;
+      background-color: #f1f5f9;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Применение информационных технологий в магистерской диссертации</h1>
+    <p><b>Тема:</b> Аналитические решения для полиномиально распределенных по поверхности граничного элемента нормальных и касательных усилий</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Роль информационных технологий</h2>
+      <p>
+        Информационные технологии играют важную роль в исследовательской деятельности, упрощая обработку данных, расчёты и визуализацию результатов.
+        В ходе работы использовались программные комплексы, обеспечивающие решение задач как аналитическими, так и численными методами.
+      </p>
+    </section>
+
+    <section>
+      <h2>Wolfram Mathematica</h2>
+      <div class="logo-container">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghtjurJ6lnxSlRzEF6HmlhJyfac-ju0tPehatFONoegj0FlLPd4dbgoKPXGC5dW9hziJmgvuqeYv5dTAxaksFdLp1JrNnVkR-7Fiaght3K9Xuwag5cdBVcz8whQHZENFTYfLgf_tKKPe9O2AWwG5ZVa6zHI0tdxmsgZmOQYowKL_y0ydEYaz6wNpmxC90/s400/Wolfram.Mathematica.14.png" alt="Mathematica" width="600" height="400">
+      </div>
+      <p>
+        Использовалась для выполнения аналитических преобразований, символьных вычислений и построения графиков распределений усилий.
+        Mathematica позволила визуализировать результаты, проверить аналитические решения и оформить их в наглядной форме.
+      </p>
+    </section>
+
+    <section>
+      <h2>ANSYS Mechanical</h2>
+      <div class="logo-container">
+        <img src="https://filecr.com/_next/image/?url=https%3A%2F%2Fmedia.imgcdn.org%2Frepo%2F2023%2F03%2Fansys-products%2F668b798f7be19-ansys-products-screenshot1.webp&w=1920&q=75" alt="ANSYS" width="600" height="400">
+      </div>
+      <p>
+        Программа ANSYS Mechanical применялась для расчёта и моделирования полиномиально распределённых нагрузок,
+        построения конечно-элементных моделей и проверки точности аналитических решений при различных граничных условиях.
+      </p>
+    </section>
+
+    <section>
+      <h2>Вспомогательные программы</h2>
+      <div class="logo-container">
+        <img src="https://miro.medium.com/v2/resize:fit:618/1*9BAEFtCzhm_1RH0-V4EgDQ.png" alt="Excel">
+        <img src="https://i2.wp.com/logohistory.net/wp-content/uploads/2023/05/Microsoft-Word-Symbol.png" alt="Word">
+        <img src="https://www.pinclipart.com/picdir/big/165-1653805_microsoft-powerpoint-logo-power-point-clipart.png" alt="PowerPoint">
+      </div>
+      <p>
+        Для обработки данных и оформления материалов использовались приложения Microsoft Office:
+      </p>
+      <ul>
+        <li><b>Excel</b> — обработка и систематизация численных результатов;</li>
+        <li><b>Word</b> — оформление диссертации, вставка графиков, формул и таблиц;</li>
+        <li><b>PowerPoint</b> — создание презентации для защиты работы.</li>
+      </ul>
+      <p>
+        Эти инструменты обеспечили удобство представления материалов, наглядность и структурность итоговой документации.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Автор: [Евгений Мильчанин] 
+  </footer>
+</body>
+</html>
